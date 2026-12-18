@@ -1,0 +1,2 @@
+# Custom Font Drop-In Directory
+# Place .ttf or .otf font files here to automatically appear in Shav Editor's Text Font Picker.

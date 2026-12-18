@@ -1,0 +1,2 @@
+# Background Texture Drop-In Directory
+# Place local .png or .jpg background textures here for Canvas Background presets.

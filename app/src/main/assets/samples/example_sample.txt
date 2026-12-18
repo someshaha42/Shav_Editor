@@ -1,0 +1,2 @@
+# Sample Media Drop-In Directory
+# Place tiny offline .mp4 / .wav / .png sample clips here for quick preview templates.

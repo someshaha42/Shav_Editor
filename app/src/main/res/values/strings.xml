@@ -1,0 +1,299 @@
+<resources>
+    <string name="app_name">Shav Editor</string>
+
+    <!-- Home & Navigation -->
+    <string name="home_tools">Tools</string>
+    <string name="home_tools_coming_soon">AI Plug-in Tools Ready</string>
+    <string name="home_tools_model_status">Drop .onnx or .tflite models into assets/models/ to activate offline AI tools.</string>
+    <string name="home_camera_cd">Open Camera</string>
+    <string name="home_camera_image">Image</string>
+    <string name="home_camera_video">Video</string>
+    <string name="home_settings_cd">Settings</string>
+    <string name="home_lets_prefix">Let\'s</string>
+    <string name="home_create_title">create</string>
+    <string name="home_empty_canvas">Empty Canvas</string>
+    <string name="home_all_format_support">All format support</string>
+    <string name="home_photo">Photo</string>
+    <string name="home_image_only">Image only</string>
+    <string name="home_recent_projects">Recent Projects</string>
+    <string name="home_search_projects_cd">Search projects</string>
+    <string name="home_search_placeholder">Search projects…</string>
+    <string name="home_more_options_cd">Project list options</string>
+    <string name="home_sort_newest">Sort: Newest</string>
+    <string name="home_sort_name">Sort: Name</string>
+    <string name="home_empty_projects_title">No projects yet</string>
+    <string name="home_empty_projects_subtitle">Tap Empty Canvas or Photo above to start editing offline.</string>
+    <string name="home_project_menu_cd">Project actions</string>
+    <string name="home_project_open">Open</string>
+    <string name="home_project_rename">Rename</string>
+    <string name="home_project_duplicate">Duplicate</string>
+    <string name="home_project_delete">Delete</string>
+
+    <!-- New Project / Photo Sheet -->
+    <string name="project_name_hint">Project name</string>
+    <string name="project_random_filename">Random numeric filename</string>
+    <string name="project_custom_ratio">Custom</string>
+    <string name="project_resolution">Resolution</string>
+    <string name="project_canvas_size_format">Canvas Size\n%1$d × %2$d</string>
+    <string name="project_frame_rate">Frame Rate</string>
+    <string name="project_format">Format</string>
+    <string name="project_format_auto">Auto</string>
+    <string name="project_format_png">PNG</string>
+    <string name="project_format_jpg">JPG</string>
+    <string name="project_format_jpg_hint">If you fill the entire canvas, it saves as JPG.</string>
+    <string name="project_format_png_hint">If you keep transparent background, it saves as PNG.</string>
+    <string name="project_background">Background</string>
+    <string name="project_bg_transparent">Transparent</string>
+    <string name="project_bg_black">Black</string>
+    <string name="project_bg_white">White</string>
+    <string name="project_bg_blur">Blur</string>
+    <string name="project_create_button">CREATE PROJECT</string>
+    <string name="toggle_on">ON</string>
+    <string name="toggle_off">OFF</string>
+
+    <!-- Settings Sheet -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_reset">Reset setting</string>
+    <string name="settings_unlimited_layers">Allow unlimited video layers</string>
+    <string name="settings_use_source_media">Use source media files</string>
+    <string name="settings_use_source_media_desc">ON: Source media files deleted from Gallery cannot be used in editing</string>
+    <string name="settings_default_photo_duration">Default photo duration</string>
+    <string name="settings_default_transition_duration">Default transition duration</string>
+    <string name="settings_link_elements">Link Elements to Frame</string>
+    <string name="settings_link_elements_desc">Attach elements (text, PIP, effects, recordings, and sound) to a specific frame of the clip.</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_system">System Default</string>
+    <string name="settings_seconds_format">%1$.1fs</string>
+
+    <!-- Editor Top Bar & Popovers -->
+    <string name="editor_back_cd">Back to projects</string>
+    <string name="editor_exit_title">Leave Editor?</string>
+    <string name="editor_exit_message">Your project is automatically saved locally. Leave to projects list?</string>
+    <string name="editor_exit_confirm">Leave</string>
+    <string name="editor_exit_cancel">Stay</string>
+    <string name="editor_zoom_cd">Canvas zoom and transform</string>
+    <string name="editor_volume_cd">Master volume</string>
+    <string name="editor_aspect_cd">Canvas aspect ratio</string>
+    <string name="editor_group">Group</string>
+    <string name="editor_undo_cd">Undo</string>
+    <string name="editor_redo_cd">Redo</string>
+    <string name="editor_export_cd">Export project</string>
+    <string name="editor_fullscreen_cd">Toggle fullscreen preview</string>
+
+    <!-- Canvas Zoom Popover -->
+    <string name="zoom_align_left">Left</string>
+    <string name="zoom_align_right">Right</string>
+    <string name="zoom_flip_horizontal">Horizontal</string>
+    <string name="zoom_flip_vertical">Vertical</string>
+    <string name="zoom_reset_cd">Reset zoom</string>
+    <string name="zoom_fit_cd">Fit to screen</string>
+
+    <!-- Aspect Ratio Labels -->
+    <string name="ratio_original">Original</string>
+    <string name="ratio_9_16">9:16</string>
+    <string name="ratio_1_1">1:1</string>
+    <string name="ratio_16_9">16:9</string>
+    <string name="ratio_4_5">4:5</string>
+    <string name="ratio_5_8">5.8</string>
+    <string name="ratio_3_4">3:4</string>
+    <string name="ratio_4_3">4:3</string>
+
+    <!-- Group Masking Popover -->
+    <string name="group_masking_title">Group Masking</string>
+    <string name="group_merge">Merge to Group</string>
+    <string name="group_object_above">Object Above</string>
+    <string name="group_object_below">Object Below</string>
+    <string name="group_selected_label">Selected:</string>
+    <string name="group_layer_format">Layer %1$d</string>
+
+    <!-- Quick Actions & Bottom Toolbar -->
+    <string name="action_duplicate">Duplicate</string>
+    <string name="action_flip_h">Flip H</string>
+    <string name="action_flip_v">Flip V</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_play">Play</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_split">Split</string>
+    <string name="action_keyframe">Keyframe</string>
+    <string name="action_curve">Curve</string>
+
+    <string name="tool_replace">Replace</string>
+    <string name="tool_crop">Crop</string>
+    <string name="tool_opacity">Opacity</string>
+    <string name="tool_speed">Speed</string>
+    <string name="tool_background">Background</string>
+    <string name="tool_blend">Blend</string>
+    <string name="tool_perception">Perception</string>
+    <string name="tool_volume">Volume</string>
+    <string name="tool_extract_audio">Extract Audio</string>
+    <string name="tool_eq">EQ</string>
+    <string name="tool_fx">Fx</string>
+    <string name="tool_edit_text">Edit Text</string>
+    <string name="tool_eraser">Eraser</string>
+
+    <!-- Add Layer Menu -->
+    <string name="add_layer_cd">Add layer</string>
+    <string name="add_main">Main</string>
+    <string name="add_pip">PIP</string>
+    <string name="add_sound">Sound</string>
+    <string name="add_text">Text</string>
+    <string name="add_all">All</string>
+    <string name="add_video">Video</string>
+    <string name="add_image">Image</string>
+    <string name="add_color">Color</string>
+    <string name="add_audio">Audio</string>
+    <string name="add_record">Record</string>
+
+    <!-- Timeline -->
+    <string name="timeline_lock_track_cd">Lock or unlock track</string>
+    <string name="timeline_drop_reorder">Drop here to reorder</string>
+    <string name="timeline_missing_media">Media Missing — Tap to Relink</string>
+    <string name="timeline_empty_hint">Tap + to add Video, Photo, Audio, or Text</string>
+
+    <!-- Curve Editor -->
+    <string name="curve_preset_title">Easing Curve Preset</string>
+    <string name="curve_custom">Custom Curve</string>
+    <string name="curve_linear">Linear</string>
+    <string name="curve_ease_in">Ease In</string>
+    <string name="curve_ease_out">Ease Out</string>
+    <string name="curve_ease_in_out">Ease In Out</string>
+
+    <!-- Music Import & Audio Extract -->
+    <string name="music_search_hint">Search audio…</string>
+    <string name="music_extract">Extract</string>
+    <string name="music_favorite">Favorite</string>
+    <string name="music_from_file">+ From File</string>
+    <string name="music_sort_newest">Newest date first</string>
+    <string name="music_sort_oldest">Oldest date first</string>
+    <string name="music_sort_name">Name (A-Z)</string>
+    <string name="music_sort_duration">Duration</string>
+    <string name="music_add_to_timeline">+ Add to Timeline</string>
+    <string name="music_extract_title">Extract Audio from Video</string>
+    <string name="music_extract_button">Extract Audio (%1$d Video)</string>
+    <string name="music_empty">No local audio tracks yet. Import from device files or extract from a video clip.</string>
+
+    <!-- Voiceover Record -->
+    <string name="record_title">Record</string>
+    <string name="record_timer_cd">3-second countdown timer</string>
+    <string name="record_rec_label">REC</string>
+    <string name="record_permission_required">Microphone permission is needed to record voiceovers offline.</string>
+    <string name="record_grant_permission">Allow Microphone</string>
+    <string name="record_apply_cd">Apply voiceover to timeline</string>
+
+    <!-- Color Picker & Generator -->
+    <string name="color_title">Color Backdrop</string>
+    <string name="color_mode_auto">Auto</string>
+    <string name="color_mode_solid">Solid</string>
+    <string name="color_mode_gradient">Gradient</string>
+    <string name="color_import">Import</string>
+
+    <!-- Opacity, Speed, Crop, Eraser, Blend, Perspective, Background, EQ, FX -->
+    <string name="common_reset">Reset</string>
+    <string name="common_apply_cd">Apply</string>
+    <string name="common_cancel_cd">Cancel</string>
+    <string name="common_done">Done</string>
+
+    <string name="opacity_title">Opacity</string>
+
+    <string name="speed_title">Speed</string>
+    <string name="speed_keep_pitch">KeepPitch</string>
+    <string name="speed_pitch">Pitch</string>
+    <string name="speed_mode_title">Speed Mode</string>
+    <string name="speed_mode_speed">Speed</string>
+    <string name="speed_mode_graph">Or Graph</string>
+
+    <string name="crop_title">Crop</string>
+    <string name="crop_free">Free</string>
+    <string name="crop_direct_save">Direct Save\nGallery</string>
+    <string name="crop_inner_mask">Inner Mask\nHide</string>
+    <string name="crop_outer_mask">Outer Mask\nHide</string>
+    <string name="crop_feather">Feather</string>
+    <string name="crop_inner">Inner</string>
+    <string name="crop_outer">Outer</string>
+
+    <string name="eraser_title">Eraser &amp; Mask</string>
+    <string name="eraser_size">Size</string>
+    <string name="eraser_hardness">Hardness</string>
+    <string name="eraser_restore">Restore</string>
+    <string name="eraser_erase">Erase</string>
+    <string name="eraser_invert">Invert</string>
+
+    <string name="blend_title">Blend</string>
+    <string name="blend_invert">Invert</string>
+    <string name="blend_background">Background</string>
+    <string name="blend_lighten">Lighten</string>
+    <string name="blend_screen">Screen</string>
+    <string name="blend_dodge">Dodge</string>
+    <string name="blend_darken">Darken</string>
+    <string name="blend_multiply">Multiply</string>
+    <string name="blend_overlay">Overlay</string>
+    <string name="blend_hard">Hard</string>
+    <string name="blend_isolate">Isolate</string>
+    <string name="blend_contrast">Contrast</string>
+    <string name="blend_divide">Divide</string>
+
+    <string name="perspective_title">Perspective</string>
+    <string name="perspective_preset">Preset</string>
+    <string name="perspective_normal">Normal</string>
+    <string name="perspective_vertical">Vertical</string>
+    <string name="perspective_horizontal">Horizontal</string>
+    <string name="perspective_right">Right</string>
+    <string name="perspective_left">Left</string>
+
+    <string name="canvas_bg_title">Canvas Background</string>
+    <string name="canvas_bg_color">COLOR</string>
+    <string name="canvas_bg_gradient">GRADIENT</string>
+    <string name="canvas_bg_pattern">PATTERN</string>
+    <string name="canvas_bg_texture">TEXTURE</string>
+
+    <string name="text_edit_title">Edit Text</string>
+    <string name="text_placeholder">Enter text…</string>
+    <string name="text_font">Font</string>
+    <string name="text_color">Color</string>
+    <string name="text_recent">RECENT</string>
+    <string name="text_import_font">+ Import</string>
+    <string name="text_my_fonts">MY FONTS</string>
+
+    <string name="eq_title">Equalizer</string>
+    <string name="fx_title">Audio FX</string>
+    <string name="fx_enable">Enable</string>
+    <string name="fx_noise_gate">Noise Gate</string>
+    <string name="fx_low_pass">Low-pass</string>
+    <string name="fx_high_pass">High-pass</string>
+    <string name="fx_reverb">Reverb</string>
+    <string name="fx_echo">Echo</string>
+    <string name="fx_hall">Hall</string>
+
+    <!-- Export Sheet & Notifications -->
+    <string name="export_save_title">Save</string>
+    <string name="export_low">Low</string>
+    <string name="export_high">High</string>
+    <string name="export_bitrate_format">Bitrate: %1$.2f Mbps</string>
+    <string name="export_estimate_format">about %1$s | %2$s free</string>
+    <string name="export_audio_only">Audio Only</string>
+    <string name="export_audio_only_desc">AAC - 128 kbps - 44.1 kHz</string>
+    <string name="export_frame_png">Current Frame as PNG</string>
+    <string name="export_save_video">Save as Video</string>
+    <string name="export_save_audio">Save Audio</string>
+    <string name="export_save_frame">Save PNG Frame</string>
+    <string name="export_in_progress">Exporting…</string>
+    <string name="export_paused">Export Paused</string>
+    <string name="export_cancel">Cancel</string>
+    <string name="export_pause">Pause</string>
+    <string name="export_resume">Resume</string>
+    <string name="export_saved_gallery">Saved to Gallery!</string>
+    <string name="export_play">Play</string>
+    <string name="export_share">Share</string>
+    <string name="export_low_storage">Not enough free storage space to export.</string>
+    <string name="export_thermal_paused">Export paused automatically to protect device temperature or battery.</string>
+    <string name="export_channel_name">Video Export</string>
+    <string name="export_channel_desc">Background video and audio export progress</string>
+    <string name="playback_channel_name">Media Preview</string>
+
+    <!-- Validation & Messages -->
+    <string name="media_invalid_error">Selected media is unsupported or corrupted.</string>
+    <string name="media_imported_toast">Added to timeline</string>
+    <string name="frame_saved_toast">Frame saved to Gallery</string>
+</resources>

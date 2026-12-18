@@ -1,0 +1,6 @@
+{
+  "name": "Shav Editor",
+  "description": "Native offline Android video and photo timeline editor with multi-track layers, curves, audio FX, and Media3 hardware export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
